@@ -21,63 +21,72 @@ My mission is to create innovative technology, support entrepreneurs, and build 
   <li><em>📫 How to reach me: support@openyhool.com · openyhoolceo@gmail.com · www.rumiparvez.openyhool.com</em></li>
   <li><em>⚡ Fun fact: I’m building an entire tech ecosystem (OpenyHool) out of Dhaka, Bangladesh, to empower the next generation of entrepreneurs!</em></li>
 </ul>
+
+
+
+
 <div align="center">
-<section style="min-height: 100vh; display: flex; justify-content: center; align-items: center;">
-<h1> 🛠️ Tech Stack & Skills</h1>
-  <table>
+
+<h1>🛠️ Tech Stack & Skills</h1>
+
+<table>
 <tr>
 <td width="50%" align="center">
-<h3>Web Development</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=html,css,js,ts,react,nextjs,tailwindcss">
+<h3>Frontend Development</h3>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark&perline=4" />
 </td>
 
 <td width="50%" align="center">
-<h3>Programming & APIs</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=rust,api,ts">
+<h3>Backend Development</h3>
+<img src="https://skillicons.dev/icons?i=nodejs,express,prisma&theme=dark&perline=4" />
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center">
-<h3>Backend & Database</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,expressjs,firebase,supabase,postgresql,mongodb,redis">
+<h3>Database & Authentication</h3>
+<img src="https://skillicons.dev/icons?i=mongodb,firebase,supabase,postgres,redis&theme=dark&perline=4" />
 </td>
 
 <td width="50%" align="center">
-<h3>UI/UX & Design</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=figma,photoshop,canva">
+<h3>UI/UX & Graphics</h3>
+<img src="https://skillicons.dev/icons?i=figma,ps&theme=dark&perline=4" />
+<br/><br/>
+<b>Canva</b>
 </td>
 </tr>
 
 <tr>
 <td colspan="2" align="center">
 <h3>Development Tools</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=git,github,gitlab,vscode,terminal,bash,npm,yarn">
+<img src="https://skillicons.dev/icons?i=git,github,gitlab,vscode,postman,npm,yarn,bash&theme=dark&perline=8" />
 </td>
 </tr>
 
 <tr>
 <td width="50%" align="center">
-<h3>DevOps & Cloud</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=docker,vercel,netlify,linux,windows">
-</td>
-<td width="50%" align="center">
-<h3>Analytics & Web</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=googleanalytics,wordpress">
+<h3>Cloud & Deployment</h3>
+<img src="https://skillicons.dev/icons?i=docker,vercel,netlify,cloudflare,workers&theme=dark&perline=4" />
 </td>
 
+<td width="50%" align="center">
+<h3>Operating Systems</h3>
+<img src="https://skillicons.dev/icons?i=linux,windows,apple&theme=dark&perline=4" />
+</td>
 </tr>
 
 <tr>
 <td colspan="2" align="center">
-<h3>AI & Productivity</h3>
-<img src="https://go-skill-icons.vercel.app/api/icons?i=chatgpt,claude,gemini,grok">
+<h3>AI & Emerging Technologies</h3>
+<img src="https://skillicons.dev/icons?i=python,ai,pytorch,tensorflow&theme=dark&perline=4" />
+<br/><br/>
+<b>AI-Assisted Development • AI Integration • Automation</b>
 </td>
 </tr>
-
 </table>
-</section>
+
 </div>
+
 
 
 
